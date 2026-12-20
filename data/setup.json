@@ -1,0 +1,46 @@
+{
+  "dimensions": 2,
+  "temperature_C": 20,
+  "rho_kg_m3": 998,
+  "mu_mPa_s": 1,
+  "sigma_N_m": 0.072,
+  "gravity_m_s2": 9.81,
+  "static_angle_deg": 57,
+  "wall_factor": 2.36,
+  "inlet_mm": 3,
+  "min_backing_mm": 2,
+  "plane_mm": 10,
+  "side_mm": 20,
+  "spacing_mm": [
+    0.5,
+    0.375
+  ],
+  "dt_ms": [
+    0.04,
+    0.025
+  ],
+  "end_ms": 320,
+  "discard_ms": 160,
+  "sample_ms": 4,
+  "threshold": 0.05,
+  "seed": 78131,
+  "validation_seed": 94907,
+  "speeds_m_s": [
+    0.14,
+    0.36,
+    0.56,
+    0.8
+  ],
+  "tilt_deg": [
+    0,
+    15,
+    30
+  ],
+  "initial": 24,
+  "variants": [
+    12,
+    12
+  ],
+  "leaders": 3,
+  "pairs": 120
+}

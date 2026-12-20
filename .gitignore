@@ -1,0 +1,14 @@
+__pycache__/
+*.dll
+*.pdb
+*.lib
+*.so
+*.exp
+*.o
+*.obj
+*.bin
+.venv/
+repeat/
+.zig-cache/
+
+video/work/
